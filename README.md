@@ -9,7 +9,7 @@
 
 <!-- PYPI-DOWNLOADS:START -->
 <p align="center">
-  Creator and maintainer of <strong>18 open-source Python packages</strong>, with downloads tracked by <a href="https://pepy.tech/">pepy.tech</a>.
+  Creator and maintainer of open-source tools with <strong>68,432 cumulative PyPI downloads</strong> across 18 packages, according to <a href="https://pepy.tech/">pepy.tech</a>. <a href="https://github.com/edujbarrios/edujbarrios/blob/main/PYPI_DOWNLOADS.md">Statistics</a>.
 </p>
 <!-- PYPI-DOWNLOADS:END -->
 
