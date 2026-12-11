@@ -1,10 +1,10 @@
-<h1 align="center">Hi, I'm Eduardo — Ed for short 👋</h1>
+<h1 align="center">Eduardo J. Barrios</h1>
 
-<h3 align="center">AI & Software Engineer · MSc in Artificial Intelligence</h3>
+<p align="center"><strong>AI &amp; Software Engineer · MSc in Artificial Intelligence</strong></p>
 
 <p align="center">
-  Building reliable, interpretable and reproducible AI systems.<br/>
-  Focused on machine learning tooling, model evaluation, multimodal systems and developer infrastructure.
+  I design and build AI systems, developer tools and programming languages.<br/>
+  My focus is on making complex software reliable, understandable and practical to use.
 </p>
 
 <!-- PYPI-DOWNLOADS:START -->
@@ -14,94 +14,70 @@
 <!-- PYPI-DOWNLOADS:END -->
 
 <p align="center">
-  <strong>Open to remote opportunities</strong> in AI/ML Engineering, Software Engineering and Developer Tooling.
-</p>
-
-<p align="center">
-  <a href="https://www.edujbarrios.com/">Website & Portfolio</a> ·
-  <a href="https://www.edujbarrios.com/blog">Technical Blog</a> ·
+  <a href="https://www.edujbarrios.com/portfolio">Portfolio &amp; case studies</a> ·
+  <a href="https://www.edujbarrios.com/ai-lab">Interactive demos</a> ·
+  <a href="https://www.edujbarrios.com/blog">Technical blog</a> ·
   <a href="mailto:edujbarrios@outlook.com">Email</a>
 </p>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/AI%20Systems-154f4f?style=flat-square&labelColor=123f40" alt="AI Systems"/>
-  <img src="https://img.shields.io/badge/Evaluation%20%26%20Observability-2b7370?style=flat-square" alt="Evaluation & Observability"/>
-  <img src="https://img.shields.io/badge/Developer%20Tools-3aa7a1?style=flat-square" alt="Developer Tools"/>
-</p>
+<p align="center">Open to remote roles in AI/ML engineering, software engineering and developer tooling.</p>
 
----
+## Selected work
 
-## Featured projects
-
-I build open-source tools that help developers and researchers understand code, evaluate models and work with reproducible evidence.
-
-| Project | What it does | Explore |
+| Project | Engineering contribution | Try it |
 | :-- | :-- | :-- |
-| **[TrainLens](https://github.com/edujbarrios/trainlens)** | Diagnoses ML training runs using local, deterministic evidence and optional LLM explanations. | [PyPI](https://pypi.org/project/trainlens/) · [Examples](https://github.com/edujbarrios/trainlens/tree/main/examples) |
-| **[Semauri](https://github.com/edujbarrios/semauri)** | A statically typed, natural-language-inspired programming language with a Rust compiler and source-aware diagnostics. | [Releases](https://github.com/edujbarrios/semauri/releases) · [Examples](https://github.com/edujbarrios/semauri/tree/main/examples) |
-| **[ASTScribe](https://github.com/edujbarrios/astscribe)** | Explains ML notebooks through static code analysis, tracing model setup, training and evaluation to their source lines. | [PyPI](https://pypi.org/project/astscribe/) · [Colab demo](https://colab.research.google.com/github/edujbarrios/astscribe/blob/main/examples/notebooks/quick_examples.ipynb) |
-| **[LastLight](https://github.com/edujbarrios/lastlight)** | Offline, standard-library-only information retrieval with inspectable sources and evidence-based refusal. | [PyPI](https://pypi.org/project/lastlight/) · [Benchmark](https://github.com/edujbarrios/lastlight-bench) |
-| **[Lispyn](https://github.com/edujbarrios/lispyn)** | Uses Hy macros to define reproducible AI experiments, run them directly or generate standard Python notebooks. | [PyPI](https://pypi.org/project/lispyn/) · [Examples](https://github.com/edujbarrios/lispyn/tree/main/examples) |
-| **[llm7R](https://github.com/edujbarrios/llm7R)** | An R client for LLM7.io, supporting streaming, tool calling, vision and data analysis. | [Releases](https://github.com/edujbarrios/llm7R/releases) |
+| **[TrainLens](https://github.com/edujbarrios/trainlens)** | ML training diagnostics that turn training histories into deterministic findings, recommendations and reports. Local execution; optional LLM explanations. | [PyPI](https://pypi.org/project/trainlens/) · [Colab](https://colab.research.google.com/github/edujbarrios/trainlens/blob/main/examples/quickstart.ipynb) |
+| **[Semauri](https://github.com/edujbarrios/semauri)** | A statically typed programming language with English-inspired syntax, a Rust compiler, source-aware diagnostics and explicit permissions. | [Releases](https://github.com/edujbarrios/semauri/releases) · [Examples](https://github.com/edujbarrios/semauri/tree/main/examples) |
+| **[ASTScribe](https://github.com/edujbarrios/astscribe)** | Static analysis of Python/Jupyter ML workflows, linking explanations to source lines without executing the analyzed code. | [PyPI](https://pypi.org/project/astscribe/) · [Colab](https://colab.research.google.com/github/edujbarrios/astscribe/blob/main/examples/notebooks/quick_examples.ipynb) |
+| **[LastLight](https://github.com/edujbarrios/lastlight)** | Offline retrieval engine with inspectable sources, resource-aware ranking and evidence-based abstention; Python standard library only. | [PyPI](https://pypi.org/project/lastlight/) · [Benchmark](https://github.com/edujbarrios/lastlight-bench) |
+| **[Lispyn](https://github.com/edujbarrios/lispyn)** | Lisp-powered tooling that turns reusable Hy macros into native PyTorch workflows and executable Jupyter notebooks. | [PyPI](https://pypi.org/project/lispyn/) · [Examples](https://github.com/edujbarrios/lispyn/tree/main/examples) |
+| **[llm7R](https://github.com/edujbarrios/llm7R)** | Third-party R client for LLM7.io, with streaming, tool calling, vision and multimodal API workflows. | [Releases](https://github.com/edujbarrios/llm7R/releases) |
 
-## Research & evaluation
+[Explore the full portfolio](https://www.edujbarrios.com/portfolio) · [Browse public repositories](https://github.com/edujbarrios?tab=repositories)
 
-My research interests include multimodal reasoning, model evaluation, evidence-grounded retrieval and efficient agent communication.
+## Engineering focus
 
-- **[LastLight Bench](https://github.com/edujbarrios/lastlight-bench)** — reproducible evaluation of offline retrieval, ranking, answer/refusal calibration, bilingual behavior and resource usage.
-- **[MIMIC-CXR Dataset Analysis](https://github.com/edujbarrios/MIMIC-CXR_dataset_analysis)** — medical imaging dataset exploration conducted as part of my MSc research.
-- **[EJB VLM Benchmark](https://github.com/edujbarrios/ejb_vlm_benchmark)** — reference-free image caption evaluation using the original CLIPScore metric.
-
-<details>
-<summary><b>More research projects and experiments</b></summary>
-
-| Project | Focus |
+| Area | Technologies and practices |
 | :-- | :-- |
-| [Cablegram](https://github.com/edujbarrios/cablegram) | Auditable context compression and token-efficient communication. |
-| [NEXO](https://github.com/edujbarrios/nexo) | Versioned communication protocol for AI agents. |
-| [Suffice](https://github.com/edujbarrios/suffice) | Minimum successful token budgets under explicit quality constraints. |
-| [MAVERICK](https://github.com/edujbarrios/maverick-oss) | Interpretable multi-agent visual reasoning. |
-| [MOSS-VL MCP](https://github.com/edujbarrios/moss-vl-mcp) | Experimental, unofficial visual tooling for coding agents; requires a separate inference backend. |
-| [Medicine Pack Extractor](https://github.com/edujbarrios/medicine-pack-extractor) | Reproducible bilingual knowledge packs from official medicine documents, for retrieval research only. |
-| [music-to-text](https://github.com/edujbarrios/music-to-text) | Local-first audio analysis and structured metadata. |
+| AI & ML engineering | Python, PyTorch, Jupyter, LLM/VLM integration, model evaluation and training diagnostics |
+| Software & language engineering | Rust, TypeScript, R, C/C++, static analysis, compiler design and API development |
+| Data & retrieval | PostgreSQL, pgvector, ChromaDB, retrieval evaluation and offline systems |
+| Application development | React, FastAPI, Docker, GitHub Actions, automated testing and package distribution |
 
-</details>
-
-## Open-source packages & developer tools
+## Additional open-source work
 
 <details>
-<summary><b>Explore my Python packages and API clients</b></summary>
+<summary><strong>AI systems, developer tools and Python packages</strong></summary>
 
 | Area | Projects |
 | :-- | :-- |
-| Retrieval & agent evidence | [context-dedup](https://github.com/edujbarrios/context-dedup), [evidenceflow](https://github.com/edujbarrios/evidenceflow), [rag-chunk-audit](https://pypi.org/project/rag-chunk-audit/) |
+| Agent workflows | [AgAIRS](https://github.com/edujbarrios/AgAIRS) — agent skills and protocols for ML/DL workflows; [NEXO](https://github.com/edujbarrios/nexo), [Cablegram](https://github.com/edujbarrios/cablegram), [Suffice](https://github.com/edujbarrios/suffice) |
+| Local AI | [Tiny CPU AI Models](https://github.com/edujbarrios/tiny-cpu-ai-models) — lightweight model launcher for CPU inference |
+| Retrieval & evidence | [context-dedup](https://github.com/edujbarrios/context-dedup), [evidenceflow](https://github.com/edujbarrios/evidenceflow), [rag-chunk-audit](https://pypi.org/project/rag-chunk-audit/) |
 | Evaluation & safety | [embedding-drift-lite](https://pypi.org/project/embedding-drift-lite/), [parametricbench](https://pypi.org/project/parametricbench/), [promptshield-llm](https://pypi.org/project/promptshield-llm/) |
-| Multimodal analysis | [metaclean-vlm](https://pypi.org/project/metaclean-vlm/), [visual-patch-audit](https://pypi.org/project/visual-patch-audit/), [vlm-occlusion](https://pypi.org/project/vlm-occlusion/), [vlm-prior-probe](https://github.com/edujbarrios/vlm-prior-probe) |
+| Computer vision & multimodal | [BoxTrail](https://github.com/edujbarrios/boxtrail) — auditable bounding-box transformations; [metaclean-vlm](https://pypi.org/project/metaclean-vlm/), [visual-patch-audit](https://pypi.org/project/visual-patch-audit/), [vlm-occlusion](https://pypi.org/project/vlm-occlusion/), [vlm-prior-probe](https://github.com/edujbarrios/vlm-prior-probe) |
 | Visualization & text | [matplotlib-dark](https://github.com/edujbarrios/matplotlib-dark), [EmDashify](https://github.com/edujbarrios/EmDashify), [egypttranslit](https://github.com/edujbarrios/egypttranslit) |
-| Generative audio | [text-to-music-prompt-structurer](https://pypi.org/project/text-to-music-prompt-structurer/) |
-| API clients | [llm7R](https://github.com/edujbarrios/llm7R), [llm-ts-api-wrapper](https://github.com/edujbarrios/llm-ts-api-wrapper) |
-
-**A little side project:** [EmDashify](https://pypi.org/project/emdashify/) turns double hyphens into proper em dashes in text, Markdown and Word documents. Because the little things matter.
+| Audio & API clients | [text-to-music-prompt-structurer](https://pypi.org/project/text-to-music-prompt-structurer/), [music-to-text](https://github.com/edujbarrios/music-to-text), [llm-ts-api-wrapper](https://github.com/edujbarrios/llm-ts-api-wrapper) |
 
 </details>
 
-## Technical resources
+## Research & technical resources
 
-| Resource | Focus |
-| :-- | :-- |
-| [edujbarrios-ai](https://github.com/edujbarrios/edujbarrios-ai) | AI algorithms from scratch in C, Python, Rust and R, with explanations and tests. |
-| [Neural Audio Theory](https://neural-audio-theory.vercel.app/) | Technical guide to AI music generation, signal processing and model architectures. |
-| [edujbarrios-ui](https://edujbarrios-ui.vercel.app/) | React and TypeScript components for AI products, dashboards and developer tools. |
+- [LastLight Bench](https://github.com/edujbarrios/lastlight-bench) — reproducible retrieval evaluation, answer/refusal calibration and resource usage.
+- [MIMIC-CXR Dataset Analysis](https://github.com/edujbarrios/MIMIC-CXR_dataset_analysis) — medical imaging dataset analysis undertaken during my MSc.
+- [EJB VLM Benchmark](https://github.com/edujbarrios/ejb_vlm_benchmark) — reference-free image caption evaluation using CLIPScore.
+- [AI algorithms from scratch](https://github.com/edujbarrios/edujbarrios-ai) — implementations in C, Python, Rust and R, with explanations and tests.
+- [Neural Audio Theory](https://neural-audio-theory.vercel.app/) — guide to neural audio generation, signal processing and model architectures.
+- [edujbarrios-ui](https://edujbarrios-ui.vercel.app/) — React and TypeScript components for AI applications and developer tools.
 
-## Core technologies
+<details>
+<summary>More experiments</summary>
 
-**Languages:** Python · Rust · TypeScript · R · C/C++
+[MAVERICK](https://github.com/edujbarrios/maverick-oss) · [MOSS-VL MCP](https://github.com/edujbarrios/moss-vl-mcp) · [Medicine Pack Extractor](https://github.com/edujbarrios/medicine-pack-extractor)
 
-**AI & data:** PyTorch · Jupyter · LLM/VLM APIs · PostgreSQL · pgvector · ChromaDB
+</details>
 
-**Software engineering:** React · FastAPI · Docker · GitHub Actions · Testing · Package distribution
-
-## Latest blog posts
+## Latest writing
 
 <!-- BLOG-POST-LIST:START -->
 - [I Created a Complete Educational Guide on AI Music Generation](https://edujbarrios.com/blog/neural-audio-theory-complete-guide)
@@ -111,7 +87,6 @@ My research interests include multimodal reasoning, model evaluation, evidence-g
 
 ---
 
-<p align="center">
-  Beyond engineering, I'm also a <a href="https://www.edujbarrios.com/music">music producer</a> with 7+ years of experience.<br/>
-  <a href="https://www.edujbarrios.com/">More about me</a> · <a href="https://github.com/edujbarrios?tab=repositories">All public repositories</a>
-</p>
+Outside engineering, I write and produce music as [EyeMad](https://www.edujbarrios.com/music).
+
+[Website](https://www.edujbarrios.com/) · [Contact](mailto:edujbarrios@outlook.com)
