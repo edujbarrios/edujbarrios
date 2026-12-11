@@ -87,6 +87,8 @@
 
 ---
 
+**A note on typography:** If you're wondering about the em dashes (—) in this README, I maintain [EmDashify](https://github.com/edujbarrios/EmDashify), a small Python library and CLI that turns double hyphens (`--`) into proper em dashes in text, Markdown and Word documents. [Available on PyPI](https://pypi.org/project/emdashify/).
+
 Outside engineering, I write and produce music as [EyeMad](https://www.edujbarrios.com/music).
 
 [Website](https://www.edujbarrios.com/) · [Contact](mailto:edujbarrios@outlook.com)
