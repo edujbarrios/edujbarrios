@@ -26,6 +26,7 @@
 
 | Project | Engineering contribution | Try it |
 | :-- | :-- | :-- |
+| **[AgAIRS](https://github.com/edujbarrios/AgAIRS)** | Agentic AI Research Stack: local-first agent skills and protocols for dataset analysis, model design, training and reproducible ML/DL experiments. | [Quick start](https://github.com/edujbarrios/AgAIRS#quick-start-use-agairs-with-your-agent) · [Examples](https://github.com/edujbarrios/AgAIRS/tree/main/examples) |
 | **[TrainLens](https://github.com/edujbarrios/trainlens)** | ML training diagnostics that turn training histories into deterministic findings, recommendations and reports. Local execution; optional LLM explanations. | [PyPI](https://pypi.org/project/trainlens/) · [Colab](https://colab.research.google.com/github/edujbarrios/trainlens/blob/main/examples/quickstart.ipynb) |
 | **[Semauri](https://github.com/edujbarrios/semauri)** | A statically typed programming language with English-inspired syntax, a Rust compiler, source-aware diagnostics and explicit permissions. | [Releases](https://github.com/edujbarrios/semauri/releases) · [Examples](https://github.com/edujbarrios/semauri/tree/main/examples) |
 | **[ASTScribe](https://github.com/edujbarrios/astscribe)** | Static analysis of Python/Jupyter ML workflows, linking explanations to source lines without executing the analyzed code. | [PyPI](https://pypi.org/project/astscribe/) · [Colab](https://colab.research.google.com/github/edujbarrios/astscribe/blob/main/examples/notebooks/quick_examples.ipynb) |
@@ -52,7 +53,7 @@
 
 | Area | Projects |
 | :-- | :-- |
-| Agent workflows | [AgAIRS](https://github.com/edujbarrios/AgAIRS) — agent skills and protocols for ML/DL workflows; [NEXO](https://github.com/edujbarrios/nexo), [Cablegram](https://github.com/edujbarrios/cablegram), [Suffice](https://github.com/edujbarrios/suffice) |
+| Agent workflows | [NEXO](https://github.com/edujbarrios/nexo), [Cablegram](https://github.com/edujbarrios/cablegram), [Suffice](https://github.com/edujbarrios/suffice) |
 | Local AI | [Tiny CPU AI Models](https://github.com/edujbarrios/tiny-cpu-ai-models) — lightweight model launcher for CPU inference |
 | Retrieval & evidence | [context-dedup](https://github.com/edujbarrios/context-dedup), [evidenceflow](https://github.com/edujbarrios/evidenceflow), [rag-chunk-audit](https://pypi.org/project/rag-chunk-audit/) |
 | Evaluation & safety | [embedding-drift-lite](https://pypi.org/project/embedding-drift-lite/), [parametricbench](https://pypi.org/project/parametricbench/), [promptshield-llm](https://pypi.org/project/promptshield-llm/) |
