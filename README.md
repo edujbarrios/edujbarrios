@@ -64,6 +64,7 @@
 
 ## Research & technical resources
 
+- **[MAVERICK](https://github.com/edujbarrios/maverick-oss) (MSc thesis)** — a multi-agent validation pipeline for refining VLM image descriptions, inspired by human cognition.
 - [LastLight Bench](https://github.com/edujbarrios/lastlight-bench) — reproducible retrieval evaluation, answer/refusal calibration and resource usage.
 - [MIMIC-CXR Dataset Analysis](https://github.com/edujbarrios/MIMIC-CXR_dataset_analysis) — medical imaging dataset analysis undertaken during my MSc.
 - [EJB VLM Benchmark](https://github.com/edujbarrios/ejb_vlm_benchmark) — reference-free image caption evaluation using CLIPScore.
@@ -74,7 +75,7 @@
 <details>
 <summary>More experiments</summary>
 
-[MAVERICK](https://github.com/edujbarrios/maverick-oss) · [MOSS-VL MCP](https://github.com/edujbarrios/moss-vl-mcp) · [Medicine Pack Extractor](https://github.com/edujbarrios/medicine-pack-extractor)
+[MOSS-VL MCP](https://github.com/edujbarrios/moss-vl-mcp) · [Medicine Pack Extractor](https://github.com/edujbarrios/medicine-pack-extractor)
 
 </details>
 
@@ -89,7 +90,5 @@
 ---
 
 **A note on typography:** If you're wondering about the em dashes (—) in this README, I maintain [EmDashify](https://github.com/edujbarrios/EmDashify), a small Python library and CLI that turns double hyphens (`--`) into proper em dashes in text, Markdown and Word documents. [Available on PyPI](https://pypi.org/project/emdashify/).
-
-Outside engineering, I write and produce music as [EyeMad](https://www.edujbarrios.com/music).
 
 [Website](https://www.edujbarrios.com/) · [Contact](mailto:edujbarrios@outlook.com)
