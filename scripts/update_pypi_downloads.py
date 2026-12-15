@@ -61,7 +61,12 @@ def downloads(package):
 
 def main():
     # Do not publish a partial sum if any request fails.
-    counts = {package: downloads(package) for package in PACKAGES}
+    counts = {}
+    for package in PACKAGES:
+        try:
+            counts[package] = downloads(package)
+        except (OSError, ValueError, ET.ParseError) as exc:
+            raise RuntimeError(f"Unable to verify Pepy downloads for {package}: {exc}") from exc
     total = sum(counts.values())
     if total <= 0:
         raise ValueError("Unexpected zero total")
