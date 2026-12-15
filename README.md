@@ -56,6 +56,7 @@
 | Agent workflows | [NEXO](https://github.com/edujbarrios/nexo), [Cablegram](https://github.com/edujbarrios/cablegram), [Suffice](https://github.com/edujbarrios/suffice) |
 | Cognitive AI | [MAVERICK AI](https://github.com/edujbarrios/maverick-ai) — human-cognition-inspired image and text analysis for AI agents ([PyPI](https://pypi.org/project/maverick-ai/)) |
 | Local AI | [Tiny CPU AI Models](https://github.com/edujbarrios/tiny-cpu-ai-models) — lightweight model launcher for CPU inference |
+| | [25LinesLM](https://github.com/edujbarrios/25LinesLM) — decoder-only Transformer built, trained and run on CPU from scratch, with a 25-line Python core |
 | Retrieval & evidence | [context-dedup](https://github.com/edujbarrios/context-dedup), [evidenceflow](https://github.com/edujbarrios/evidenceflow), [rag-chunk-audit](https://pypi.org/project/rag-chunk-audit/) |
 | Evaluation & safety | [embedding-drift-lite](https://pypi.org/project/embedding-drift-lite/), [parametricbench](https://pypi.org/project/parametricbench/), [promptshield-llm](https://pypi.org/project/promptshield-llm/) |
 | Computer vision & multimodal | [BoxTrail](https://github.com/edujbarrios/boxtrail) — auditable bounding-box transformations; [metaclean-vlm](https://pypi.org/project/metaclean-vlm/), [visual-patch-audit](https://pypi.org/project/visual-patch-audit/), [vlm-occlusion](https://pypi.org/project/vlm-occlusion/), [vlm-prior-probe](https://github.com/edujbarrios/vlm-prior-probe) |
