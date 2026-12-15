@@ -25,7 +25,8 @@ PACKAGES = [
     "vlm-prior-probe",
     "matplotlib-dark",
     "egypttranslit",
-    "text-to-music-prompt-structurer"
+    "text-to-music-prompt-structurer",
+    "maverick-ai",
 ]
 ROOT = Path(__file__).resolve().parents[1]
 START = "<!-- PYPI-DOWNLOADS:START -->"
