@@ -1,23 +1,23 @@
-<h1 align="center">Eduardo J. Barrios</h1>
+<h1>Eduardo J. Barrios</h1>
 
-<p align="center"><strong>AI &amp; Software Engineer · MSc in Artificial Intelligence</strong></p>
+<p><strong>AI &amp; Software Engineer · MSc in Artificial Intelligence</strong></p>
 
-<p align="center">I build reliable AI systems, developer tools and programming languages.</p>
+<p>I build reliable AI systems, developer tools and programming languages.</p>
 
 <!-- PYPI-DOWNLOADS:START -->
-<p align="center">
-  Creator and maintainer of open-source tools with <strong>73,190 cumulative PyPI downloads</strong> across 18 packages, according to <a href="https://pepy.tech/">pepy.tech</a>. <a href="https://github.com/edujbarrios/edujbarrios/blob/main/PYPI_DOWNLOADS.md">Statistics</a>.
+<p>
+  Creator and maintainer of open-source tools with <strong>73,190 cumulative PyPI downloads</strong> across 18 packages, according to <a href="https://pepy.tech/">pepy.tech</a>.
 </p>
 <!-- PYPI-DOWNLOADS:END -->
 
-<p align="center">
+<p>
   <a href="https://www.edujbarrios.com/portfolio">Portfolio &amp; case studies</a> ·
   <a href="https://www.edujbarrios.com/ai-lab">Interactive demos</a> ·
   <a href="https://www.edujbarrios.com/blog">Technical blog</a> ·
   <a href="mailto:edujbarrios@outlook.com">Email</a>
 </p>
 
-<p align="center">Open to remote roles in AI/ML, software engineering and developer tooling.</p>
+<p>Open to remote roles in AI/ML, software engineering and developer tooling.</p>
 
 ## Selected work
 
