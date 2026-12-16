@@ -24,18 +24,115 @@
 
 ## Selected work
 
-| Project | Engineering contribution | Try it |
-| :-- | :-- | :-- |
-| **[AgAIRS](https://github.com/edujbarrios/AgAIRS)** | Agentic AI Research Stack: local-first agent skills and protocols for dataset analysis, model design, training and reproducible ML/DL experiments. | [Quick start](https://github.com/edujbarrios/AgAIRS#quick-start-use-agairs-with-your-agent) · [Examples](https://github.com/edujbarrios/AgAIRS/tree/main/examples) |
-| **[TrainLens](https://github.com/edujbarrios/trainlens)** | ML training diagnostics that turn training histories into deterministic findings, recommendations and reports. Local execution; optional LLM explanations. | [PyPI](https://pypi.org/project/trainlens/) · [Colab](https://colab.research.google.com/github/edujbarrios/trainlens/blob/main/examples/quickstart.ipynb) |
-| **[Semauri](https://github.com/edujbarrios/semauri)** | A statically typed programming language with English-inspired syntax, a Rust compiler, source-aware diagnostics and explicit permissions. | [Releases](https://github.com/edujbarrios/semauri/releases) · [Examples](https://github.com/edujbarrios/semauri/tree/main/examples) |
-| **[ASTScribe](https://github.com/edujbarrios/astscribe)** | Static analysis of Python/Jupyter ML workflows, linking explanations to source lines without executing the analyzed code. | [PyPI](https://pypi.org/project/astscribe/) · [Colab](https://colab.research.google.com/github/edujbarrios/astscribe/blob/main/examples/notebooks/quick_examples.ipynb) |
-| **[LastLight](https://github.com/edujbarrios/lastlight)** | Offline retrieval engine with inspectable sources, resource-aware ranking and evidence-based abstention; Python standard library only. | [PyPI](https://pypi.org/project/lastlight/) · [Benchmark](https://github.com/edujbarrios/lastlight-bench) |
-| **[Lispyn](https://github.com/edujbarrios/lispyn)** | Lisp-powered tooling that turns reusable Hy macros into native PyTorch workflows and executable Jupyter notebooks. | [PyPI](https://pypi.org/project/lispyn/) · [Examples](https://github.com/edujbarrios/lispyn/tree/main/examples) |
-| **[NCMDS](https://github.com/edujbarrios/ncmds)** | Local-first Markdown documentation site builder with automatic navigation, metadata-aware search, backlink analysis and Quarto Markdown export; built with TypeScript and Express. | [Live demo](https://ncmds.vercel.app/) · [Technical article](https://www.edujbarrios.com/blog/building-ncmds-documentation-site-builder) |
-| **[llm7R](https://github.com/edujbarrios/llm7R)** | Third-party R client for LLM7.io, with streaming, tool calling, vision and multimodal API workflows. | [Releases](https://github.com/edujbarrios/llm7R/releases) |
+<table>
+<tr>
+<td width="50%" valign="top">
 
-[Explore the full portfolio](https://www.edujbarrios.com/portfolio) · [Browse public repositories](https://github.com/edujbarrios?tab=repositories)
+### [AgAIRS](https://github.com/edujbarrios/AgAIRS)
+
+Agentic AI Research Stack: local-first agent skills and protocols for dataset analysis, model design, training and reproducible ML/DL experiments.
+
+**Tech:** Markdown · Agent Skills · ML/DL · Research Protocols
+
+[Quick start](https://github.com/edujbarrios/AgAIRS#quick-start-use-agairs-with-your-agent) · [Examples](https://github.com/edujbarrios/AgAIRS/tree/main/examples)
+
+</td>
+<td width="50%" valign="top">
+
+### [TrainLens](https://github.com/edujbarrios/trainlens)
+
+ML training diagnostics that turn training histories into deterministic findings, recommendations and reports. Local execution; optional LLM explanations.
+
+**Tech:** Python · Jupyter · ML Diagnostics · Optional LLMs
+
+[PyPI](https://pypi.org/project/trainlens/) · [Colab](https://colab.research.google.com/github/edujbarrios/trainlens/blob/main/examples/quickstart.ipynb)
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" valign="top">
+
+### [Semauri](https://github.com/edujbarrios/semauri)
+
+A statically typed programming language with English-inspired syntax, a Rust compiler, source-aware diagnostics and explicit permissions.
+
+**Tech:** Rust · Compiler Design · Static Typing
+
+[Releases](https://github.com/edujbarrios/semauri/releases) · [Examples](https://github.com/edujbarrios/semauri/tree/main/examples)
+
+</td>
+<td width="50%" valign="top">
+
+### [ASTScribe](https://github.com/edujbarrios/astscribe)
+
+Static analysis of Python/Jupyter ML workflows, linking explanations to source lines without executing the analyzed code.
+
+**Tech:** Python · AST · Jupyter · PyTorch
+
+[PyPI](https://pypi.org/project/astscribe/) · [Colab](https://colab.research.google.com/github/edujbarrios/astscribe/blob/main/examples/notebooks/quick_examples.ipynb)
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" valign="top">
+
+### [LastLight](https://github.com/edujbarrios/lastlight)
+
+Offline retrieval engine with inspectable sources, resource-aware ranking and evidence-based abstention; Python standard library only.
+
+**Tech:** Python Standard Library · Information Retrieval · Offline Systems
+
+[PyPI](https://pypi.org/project/lastlight/) · [Benchmark](https://github.com/edujbarrios/lastlight-bench)
+
+</td>
+<td width="50%" valign="top">
+
+### [Lispyn](https://github.com/edujbarrios/lispyn)
+
+Lisp-powered tooling that turns reusable Hy macros into native PyTorch workflows and executable Jupyter notebooks.
+
+**Tech:** Hy (Lisp) · Python · PyTorch · Jupyter
+
+[PyPI](https://pypi.org/project/lispyn/) · [Examples](https://github.com/edujbarrios/lispyn/tree/main/examples)
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" valign="top">
+
+### [NCMDS](https://github.com/edujbarrios/ncmds)
+
+Local-first Markdown documentation site builder with automatic navigation, metadata-aware search, backlink analysis and Quarto Markdown export; built with TypeScript and Express.
+
+**Tech:** TypeScript · Node.js · Express · Markdown
+
+[Live demo](https://ncmds.vercel.app/) · [Technical article](https://www.edujbarrios.com/blog/building-ncmds-documentation-site-builder)
+
+</td>
+<td width="50%" valign="top">
+
+### [llm7R](https://github.com/edujbarrios/llm7R)
+
+Third-party R client for LLM7.io, with streaming, tool calling, vision and multimodal API workflows.
+
+**Tech:** R · httr · jsonlite · LLM7.io API
+
+[Releases](https://github.com/edujbarrios/llm7R/releases)
+
+</td>
+</tr>
+</table>
+
+<div align="center">
+
+<a href="https://github.com/edujbarrios?tab=repositories"><img src="https://img.shields.io/badge/Explore%20All%20Repositories-4F46E5?style=for-the-badge&logo=github&logoColor=white" alt="Explore all repositories"/></a>
+
+[Explore the full portfolio](https://www.edujbarrios.com/portfolio)
+
+</div>
 
 ## Engineering focus
 
