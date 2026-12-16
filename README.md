@@ -2,10 +2,7 @@
 
 <p align="center"><strong>AI &amp; Software Engineer · MSc in Artificial Intelligence</strong></p>
 
-<p align="center">
-  I design and build AI systems, developer tools and programming languages.<br/>
-  My focus is on making complex software reliable, understandable and practical to use.
-</p>
+<p align="center">I build reliable AI systems, developer tools and programming languages.</p>
 
 <!-- PYPI-DOWNLOADS:START -->
 <p align="center">
@@ -20,7 +17,7 @@
   <a href="mailto:edujbarrios@outlook.com">Email</a>
 </p>
 
-<p align="center">Open to remote roles in AI/ML engineering, software engineering and developer tooling.</p>
+<p align="center">Open to remote roles in AI/ML, software engineering and developer tooling.</p>
 
 ## Selected work
 
@@ -82,7 +79,7 @@ Static analysis of Python/Jupyter ML workflows, linking explanations to source l
 
 Offline retrieval engine with inspectable sources, resource-aware ranking and evidence-based abstention; Python standard library only.
 
-**Tech:** Python Standard Library · Information Retrieval · Offline Systems
+**Tech:** Python Standard Library · BM25 · RAG-ready Retrieval · Offline Systems
 
 [PyPI](https://pypi.org/project/lastlight/) · [Benchmark](https://github.com/edujbarrios/lastlight-bench)
 
@@ -127,8 +124,6 @@ Third-party R client for LLM7.io, with streaming, tool calling, vision and multi
 </table>
 
 <div align="center">
-
-<a href="https://github.com/edujbarrios?tab=repositories"><img src="https://img.shields.io/badge/Explore%20All%20Repositories-4F46E5?style=for-the-badge&logo=github&logoColor=white" alt="Explore all repositories"/></a>
 
 [Explore the full portfolio](https://www.edujbarrios.com/portfolio)
 
