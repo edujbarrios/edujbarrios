@@ -21,6 +21,8 @@
 
 ## Selected work
 
+<div align="center">
+
 <table>
 <tr>
 <td width="50%" valign="top">
@@ -123,6 +125,8 @@ Third-party R client for LLM7.io with streaming,<br/>tool calling, vision and mu
 </tr>
 </table>
 
+</div>
+
 <div align="center">
 
 [Explore the full portfolio](https://www.edujbarrios.com/portfolio)
@@ -145,7 +149,7 @@ Third-party R client for LLM7.io with streaming,<br/>tool calling, vision and mu
 
 | Area | Projects |
 | :-- | :-- |
-| Agent workflows | [NEXO](https://github.com/edujbarrios/nexo), [Cablegram](https://github.com/edujbarrios/cablegram), [Suffice](https://github.com/edujbarrios/suffice) |
+| Agent workflows | [NEXO](https://github.com/edujbarrios/nexo), [Cablegram](https://github.com/edujbarrios/cablegram), [Suffice](https://github.com/edujbarrios/suffice), [portable-llm-context](https://github.com/edujbarrios/portable-llm-context) |
 | Cognitive AI | [MAVERICK AI](https://github.com/edujbarrios/maverick-ai) — human-cognition-inspired image and text analysis for AI agents ([PyPI](https://pypi.org/project/maverick-ai/)) |
 | Local AI | [Tiny CPU AI Models](https://github.com/edujbarrios/tiny-cpu-ai-models) — lightweight model launcher for CPU inference<br/>[25LinesLM](https://github.com/edujbarrios/25LinesLM) — decoder-only Transformer built, trained and run on CPU from scratch, with a 25-line Python core |
 | Retrieval & evidence | [context-dedup](https://github.com/edujbarrios/context-dedup), [evidenceflow](https://github.com/edujbarrios/evidenceflow), [rag-chunk-audit](https://pypi.org/project/rag-chunk-audit/) |
