@@ -27,6 +27,11 @@ PACKAGES = [
     "egypttranslit",
     "text-to-music-prompt-structurer",
     "maverick-ai",
+    "portable-llm-context",
+    "boxtrail",
+    "nexo-agent-protocol",
+    "spectralaudit",
+    "openai-image-token-counter",
 ]
 ROOT = Path(__file__).resolve().parents[1]
 START = "<!-- PYPI-DOWNLOADS:START -->"
