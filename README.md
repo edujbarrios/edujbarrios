@@ -6,7 +6,7 @@
 
 <!-- PYPI-DOWNLOADS:START -->
 <p align="center">
-  Creator and maintainer of open-source tools with <strong>77,922 cumulative PyPI downloads</strong> across 19 packages, according to <a href="https://pepy.tech/">pepy.tech</a>. <a href="https://github.com/edujbarrios/edujbarrios/blob/main/PYPI_DOWNLOADS.md">Statistics</a>.
+  Creator and maintainer of open-source tools with <strong>87,196 cumulative PyPI downloads</strong> across 24 packages, according to <a href="https://pepy.tech/">pepy.tech</a>. <a href="https://github.com/edujbarrios/edujbarrios/blob/main/PYPI_DOWNLOADS.md">Statistics</a>.
 </p>
 <!-- PYPI-DOWNLOADS:END -->
 
