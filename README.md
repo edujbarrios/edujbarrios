@@ -108,7 +108,7 @@ Local-first Markdown documentation sites with<br/>search, navigation, backlinks 
 
 **Tech:** TypeScript · Node.js · Express
 
-[Live demo](https://ncmds.vercel.app/) · [Technical article](https://www.edujbarrios.com/blog/building-ncmds-documentation-site-builder)
+[Live demo](https://ncmds.vercel.app/)
 
 </td>
 <td width="50%" valign="top">
@@ -180,9 +180,9 @@ Third-party R client for LLM7.io with streaming,<br/>tool calling, vision and mu
 ## Latest writing
 
 <!-- BLOG-POST-LIST:START -->
-- [I Created a Complete Educational Guide on AI Music Generation](https://edujbarrios.com/blog/neural-audio-theory-complete-guide)
-- [I Built My Own Documentation Site Builder - Here's Why and How](https://www.edujbarrios.com/blog/building-ncmds-documentation-site-builder)
-- [I Built a Notebook Engine for C, and the Potential Is Incredible](https://edujbarrios.com/blog/c-notebook-engine-potential)
+- [Three Double Hyphens, Two Em Dashes](https://www.edujbarrios.com/blog/why-i-built-emdashify) · EmDashify
+- [The Short Way Around a Radial Menu](https://www.edujbarrios.com/blog/the-short-way-around-a-radial-menu)
+- [The Right Answer From the Wrong Document](https://www.edujbarrios.com/blog/the-right-answer-from-the-wrong-document)
 <!-- BLOG-POST-LIST:END -->
 
 ---
