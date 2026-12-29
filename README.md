@@ -5,7 +5,7 @@
 Building AI systems, developer tools and programming languages. Open to remote roles.
 
 <!-- PYPI-DOWNLOADS:START -->
-**91,634 cumulative PyPI downloads** according to the [statistics](https://github.com/edujbarrios/edujbarrios/blob/main/PYPI_DOWNLOADS.md).
+Reached **91,634 cumulative PyPI downloads** across my published Python libraries, according to the [statistics](https://github.com/edujbarrios/edujbarrios/blob/main/PYPI_DOWNLOADS.md).
 <!-- PYPI-DOWNLOADS:END -->
 
 *The em dashes in this README are courtesy of my tool [EmDashify](https://github.com/edujbarrios/EmDashify).*

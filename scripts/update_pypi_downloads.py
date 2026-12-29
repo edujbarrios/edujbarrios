@@ -98,7 +98,7 @@ def main():
         raise ValueError("Missing or duplicate README markers")
     section = (
         START + "\n"
-        f'**{total:,} cumulative PyPI downloads** according to the '
+        f'Reached **{total:,} cumulative PyPI downloads** across my published Python libraries, according to the '
         '[statistics](https://github.com/edujbarrios/edujbarrios/blob/main/PYPI_DOWNLOADS.md).\n'
         + END
     )
