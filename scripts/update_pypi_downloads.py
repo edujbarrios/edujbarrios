@@ -4,6 +4,7 @@ from pathlib import Path
 import re
 import time
 from urllib.request import Request, urlopen
+from urllib.error import HTTPError
 from urllib.parse import urlencode
 import xml.etree.ElementTree as ET
 
@@ -34,6 +35,7 @@ PACKAGES = [
     "openai-image-token-counter",
     "scriptobello",
 ]
+NEW_PACKAGES = {"scriptobello"}
 ROOT = Path(__file__).resolve().parents[1]
 START = "<!-- PYPI-DOWNLOADS:START -->"
 END = "<!-- PYPI-DOWNLOADS:END -->"
@@ -66,12 +68,25 @@ def downloads(package):
 
 
 def main():
-    # Do not publish a partial sum if any request fails.
+    # Keep verified totals fail-closed. A new package that Pepy does not
+    # recognize yet may be listed as pending, but never counted as zero.
+    report_path = ROOT / "PYPI_DOWNLOADS.md"
+    previous_report = report_path.read_text(encoding="utf-8")
     counts = {}
+    pending = []
     for package in PACKAGES:
         try:
             counts[package] = downloads(package)
         except (OSError, ValueError, ET.ParseError) as exc:
+            previously_verified = re.search(
+                rf"^\| \[{re.escape(package)}\]\(https://pepy\.tech/projects/[^)]+\) \| [\d,]+ \|$",
+                previous_report, re.MULTILINE,
+            )
+            if (package in NEW_PACKAGES and not previously_verified
+                    and isinstance(exc, HTTPError) and exc.code == 404):
+                pending.append(package)
+                print(f"Pending Pepy data for {package}: HTTP 404")
+                continue
             raise RuntimeError(f"Unable to verify Pepy downloads for {package}: {exc}") from exc
     total = sum(counts.values())
     if total <= 0:
@@ -85,8 +100,11 @@ def main():
         START + "\n<p align=\"center\">\n"
         f'  Creator and maintainer of open-source tools with <strong>{total:,} cumulative PyPI downloads</strong> '
         'across ' + str(len(counts)) + ' packages, according to <a href="https://pepy.tech/">pepy.tech</a>. '
-        '<a href="https://github.com/edujbarrios/edujbarrios/blob/main/PYPI_DOWNLOADS.md">Statistics</a>.\n'
-        "</p>\n" + END
+        '<a href="https://github.com/edujbarrios/edujbarrios/blob/main/PYPI_DOWNLOADS.md">Statistics</a>.'
+        + (' Awaiting verified Pepy data for ' + ', '.join(
+            f'<a href="https://pepy.tech/projects/{name}">{name}</a>' for name in pending
+        ) + '; not included in the total.' if pending else '')
+        + "\n</p>\n" + END
     )
     before, remainder = readme.split(START, 1)
     _, after = remainder.split(END, 1)
@@ -98,7 +116,11 @@ def main():
     ]
     report.extend(f"| [{name}](https://pepy.tech/projects/{name}) | {count:,} |"
                   for name, count in sorted(counts.items(), key=lambda item: (-item[1], item[0])))
-    (ROOT / "PYPI_DOWNLOADS.md").write_text("\n".join(report) + "\n", encoding="utf-8")
+    report.extend(f"| [{name}](https://pepy.tech/projects/{name}) | Pending (Pepy HTTP 404) |"
+                  for name in pending)
+    if pending:
+        report.extend(["", "Pending packages are not included in the verified total."])
+    report_path.write_text("\n".join(report) + "\n", encoding="utf-8")
     path.write_text(before + section + after, encoding="utf-8")
     print(f"Verified total: {total:,} downloads across {len(counts)} packages")
 
