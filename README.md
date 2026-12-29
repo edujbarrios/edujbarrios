@@ -6,7 +6,7 @@
 
 <!-- PYPI-DOWNLOADS:START -->
 <p align="center">
-  Creator and maintainer of open-source tools with <strong>91,294 cumulative PyPI downloads</strong> across 24 packages, according to <a href="https://pepy.tech/">pepy.tech</a>. <a href="https://github.com/edujbarrios/edujbarrios/blob/main/PYPI_DOWNLOADS.md">Statistics</a>.
+  Creator and maintainer of open-source tools with <strong>91,634 cumulative PyPI downloads</strong> across 24 packages, according to <a href="https://pepy.tech/">pepy.tech</a>. <a href="https://github.com/edujbarrios/edujbarrios/blob/main/PYPI_DOWNLOADS.md">Statistics</a>. Awaiting verified Pepy data for <a href="https://pepy.tech/projects/scriptobello">scriptobello</a>; not included in the total.
 </p>
 <!-- PYPI-DOWNLOADS:END -->
 
