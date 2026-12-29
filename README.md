@@ -37,19 +37,21 @@ Building AI systems, developer tools and programming languages. Open to remote r
 | Agent workflows | [NEXO](https://github.com/edujbarrios/nexo), [Cablegram](https://github.com/edujbarrios/cablegram), [Suffice](https://github.com/edujbarrios/suffice), [portable-llm-context](https://github.com/edujbarrios/portable-llm-context) |
 | Cognitive AI | [MAVERICK AI](https://github.com/edujbarrios/maverick-ai) — human-cognition-inspired image and text analysis for AI agents ([PyPI](https://pypi.org/project/maverick-ai/)) |
 | Local AI | [Tiny CPU AI Models](https://github.com/edujbarrios/tiny-cpu-ai-models) — lightweight model launcher for CPU inference<br/>[25LinesLM](https://github.com/edujbarrios/25LinesLM) — decoder-only Transformer built, trained and run on CPU from scratch, with a 25-line Python core |
-| ML tooling | [ASTScribe](https://github.com/edujbarrios/astscribe) — static analysis of ML notebooks without execution ([PyPI](https://pypi.org/project/astscribe/) · [Colab](https://colab.research.google.com/github/edujbarrios/astscribe/blob/main/examples/notebooks/quick_examples.ipynb)) |
-| Retrieval & evidence | [LastLight](https://github.com/edujbarrios/lastlight) — offline, auditable retrieval with adaptive ranking and evidence-based abstention ([PyPI](https://pypi.org/project/lastlight/))<br/>[context-dedup](https://github.com/edujbarrios/context-dedup), [evidenceflow](https://github.com/edujbarrios/evidenceflow), [rag-chunk-audit](https://pypi.org/project/rag-chunk-audit/) |
+| Retrieval & evidence | [context-dedup](https://github.com/edujbarrios/context-dedup), [evidenceflow](https://github.com/edujbarrios/evidenceflow), [rag-chunk-audit](https://pypi.org/project/rag-chunk-audit/) |
 | Evaluation & safety | [embedding-drift-lite](https://pypi.org/project/embedding-drift-lite/), [parametricbench](https://pypi.org/project/parametricbench/), [promptshield-llm](https://pypi.org/project/promptshield-llm/) |
 | Computer vision & multimodal | [BoxTrail](https://github.com/edujbarrios/boxtrail) — auditable bounding-box transformations; [metaclean-vlm](https://pypi.org/project/metaclean-vlm/), [visual-patch-audit](https://pypi.org/project/visual-patch-audit/), [vlm-occlusion](https://pypi.org/project/vlm-occlusion/), [vlm-prior-probe](https://github.com/edujbarrios/vlm-prior-probe) |
 | Visualization & text | [matplotlib-dark](https://github.com/edujbarrios/matplotlib-dark), [EmDashify](https://github.com/edujbarrios/EmDashify), [egypttranslit](https://github.com/edujbarrios/egypttranslit) |
-| Audio & API clients | [llm7R](https://github.com/edujbarrios/llm7R) — R client for LLM7.io with streaming, tool calling and vision ([Releases](https://github.com/edujbarrios/llm7R/releases))<br/>[text-to-music-prompt-structurer](https://pypi.org/project/text-to-music-prompt-structurer/), [music-to-text](https://github.com/edujbarrios/music-to-text), [llm-ts-api-wrapper](https://github.com/edujbarrios/llm-ts-api-wrapper) |
+| Audio & API clients | [text-to-music-prompt-structurer](https://pypi.org/project/text-to-music-prompt-structurer/), [music-to-text](https://github.com/edujbarrios/music-to-text), [llm-ts-api-wrapper](https://github.com/edujbarrios/llm-ts-api-wrapper) |
 
 </details>
 
 ## Research & technical resources
 
 - **[MAVERICK](https://github.com/edujbarrios/maverick-oss) (MSc thesis)** — a multi-agent validation pipeline for refining VLM image descriptions, inspired by human cognition.
+- [LastLight](https://github.com/edujbarrios/lastlight) — offline, auditable retrieval with adaptive ranking and evidence-based abstention ([PyPI](https://pypi.org/project/lastlight/))
 - [LastLight Bench](https://github.com/edujbarrios/lastlight-bench) — reproducible retrieval evaluation, answer/refusal calibration and resource usage.
+- [ASTScribe](https://github.com/edujbarrios/astscribe) — static analysis of ML notebooks without execution ([PyPI](https://pypi.org/project/astscribe/) · [Colab](https://colab.research.google.com/github/edujbarrios/astscribe/blob/main/examples/notebooks/quick_examples.ipynb))
+- [llm7R](https://github.com/edujbarrios/llm7R) — R client for LLM7.io with streaming, tool calling and vision ([Releases](https://github.com/edujbarrios/llm7R/releases))
 - [MIMIC-CXR Dataset Analysis](https://github.com/edujbarrios/MIMIC-CXR_dataset_analysis) — medical imaging dataset analysis undertaken during my MSc.
 - [EJB VLM Benchmark](https://github.com/edujbarrios/ejb_vlm_benchmark) — reference-free image caption evaluation using CLIPScore.
 - [AI algorithms from scratch](https://github.com/edujbarrios/edujbarrios-ai) — implementations in C, Python, Rust and R, with explanations and tests.
