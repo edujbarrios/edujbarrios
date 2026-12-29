@@ -8,7 +8,9 @@ Building AI systems, developer tools and programming languages. Open to remote r
 **91,634 cumulative PyPI downloads** according to the [statistics](https://github.com/edujbarrios/edujbarrios/blob/main/PYPI_DOWNLOADS.md).
 <!-- PYPI-DOWNLOADS:END -->
 
-[Portfolio](https://www.edujbarrios.com/portfolio) · [AI Lab](https://www.edujbarrios.com/ai-lab) · [Blog](https://www.edujbarrios.com/blog) · [Email](mailto:edujbarrios@outlook.com)
+*The em dashes in this README are courtesy of my tool [EmDashify](https://github.com/edujbarrios/EmDashify).*
+
+[Website](https://www.edujbarrios.com/) · [Portfolio](https://www.edujbarrios.com/portfolio) · [AI Lab](https://www.edujbarrios.com/ai-lab) · [Blog](https://www.edujbarrios.com/blog) · [Email](mailto:edujbarrios@outlook.com)
 
 ## Actively working on
 
@@ -72,9 +74,3 @@ Building AI systems, developer tools and programming languages. Open to remote r
 - [The Short Way Around a Radial Menu](https://www.edujbarrios.com/blog/the-short-way-around-a-radial-menu)
 - [The Right Answer From the Wrong Document](https://www.edujbarrios.com/blog/the-right-answer-from-the-wrong-document)
 <!-- BLOG-POST-LIST:END -->
-
----
-
-**A note on typography:** If you're wondering about the em dashes (—) in this README, I maintain [EmDashify](https://github.com/edujbarrios/EmDashify), a small Python library and CLI that turns double hyphens (`--`) into proper em dashes in text, Markdown and Word documents. [Available on PyPI](https://pypi.org/project/emdashify/).
-
-[Website](https://www.edujbarrios.com/) · [Contact](mailto:edujbarrios@outlook.com)
