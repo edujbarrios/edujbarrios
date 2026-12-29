@@ -102,13 +102,13 @@ Reusable Lisp macros for native PyTorch workflows<br/>and executable Jupyter res
 <tr>
 <td width="50%" valign="top">
 
-### [NCMDS](https://github.com/edujbarrios/ncmds)
+### [ScriptoBello](https://github.com/edujbarrios/scriptobello)
 
-Local-first Markdown documentation sites with<br/>search, navigation, backlinks and Quarto export.
+Websites, documentation and data reports from<br/>a single Python file with Markdown and macros.
 
-**Tech:** TypeScript · Node.js · Express
+**Tech:** Python · Markdown · Web Publishing
 
-[Live demo](https://ncmds.vercel.app/)
+[PyPI](https://pypi.org/project/scriptobello/) · [Documentation](https://scriptobello.vercel.app/)
 
 </td>
 <td width="50%" valign="top">

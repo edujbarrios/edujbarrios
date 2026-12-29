@@ -32,6 +32,7 @@ PACKAGES = [
     "nexo-agent-protocol",
     "spectralaudit",
     "openai-image-token-counter",
+    "scriptobello",
 ]
 ROOT = Path(__file__).resolve().parents[1]
 START = "<!-- PYPI-DOWNLOADS:START -->"
