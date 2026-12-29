@@ -10,7 +10,7 @@ Building AI systems, developer tools and programming languages. Open to remote r
 
 *The em dashes in this README are courtesy of my tool [EmDashify](https://github.com/edujbarrios/EmDashify).*
 
-[Website](https://www.edujbarrios.com/) · [Portfolio](https://www.edujbarrios.com/portfolio) · [AI Lab](https://www.edujbarrios.com/ai-lab) · [Blog](https://www.edujbarrios.com/blog) · [Email](mailto:edujbarrios@outlook.com)
+[Website](https://www.edujbarrios.com/) · [Blog](https://www.edujbarrios.com/blog) · [Email](mailto:edujbarrios@outlook.com)
 
 ## Actively working on
 
