@@ -5,7 +5,7 @@
 Building AI systems, developer tools and programming languages. Open to remote roles.
 
 <!-- PYPI-DOWNLOADS:START -->
-**91,634 cumulative PyPI downloads** across 24 packages · [Pepy](https://pepy.tech/) · [Statistics](https://github.com/edujbarrios/edujbarrios/blob/main/PYPI_DOWNLOADS.md) · Pending: [scriptobello](https://pepy.tech/projects/scriptobello)
+**91,634 cumulative PyPI downloads** according to the [statistics](https://github.com/edujbarrios/edujbarrios/blob/main/PYPI_DOWNLOADS.md).
 <!-- PYPI-DOWNLOADS:END -->
 
 [Portfolio](https://www.edujbarrios.com/portfolio) · [AI Lab](https://www.edujbarrios.com/ai-lab) · [Blog](https://www.edujbarrios.com/blog) · [Email](mailto:edujbarrios@outlook.com)

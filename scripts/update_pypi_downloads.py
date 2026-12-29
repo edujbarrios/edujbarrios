@@ -98,13 +98,9 @@ def main():
         raise ValueError("Missing or duplicate README markers")
     section = (
         START + "\n"
-        f'**{total:,} cumulative PyPI downloads** across {len(counts)} packages · '
-        '[Pepy](https://pepy.tech/) · '
-        '[Statistics](https://github.com/edujbarrios/edujbarrios/blob/main/PYPI_DOWNLOADS.md)'
-        + (' · Pending: ' + ', '.join(
-            f'[{name}](https://pepy.tech/projects/{name})' for name in pending
-        ) if pending else '')
-        + "\n" + END
+        f'**{total:,} cumulative PyPI downloads** according to the '
+        '[statistics](https://github.com/edujbarrios/edujbarrios/blob/main/PYPI_DOWNLOADS.md).\n'
+        + END
     )
     before, remainder = readme.split(START, 1)
     _, after = remainder.split(END, 1)
