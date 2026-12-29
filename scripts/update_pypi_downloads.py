@@ -97,14 +97,14 @@ def main():
     if readme.count(START) != 1 or readme.count(END) != 1:
         raise ValueError("Missing or duplicate README markers")
     section = (
-        START + "\n<p align=\"center\">\n"
-        f'  Creator and maintainer of open-source tools with <strong>{total:,} cumulative PyPI downloads</strong> '
-        'across ' + str(len(counts)) + ' packages, according to <a href="https://pepy.tech/">pepy.tech</a>. '
-        '<a href="https://github.com/edujbarrios/edujbarrios/blob/main/PYPI_DOWNLOADS.md">Statistics</a>.'
-        + (' Awaiting verified Pepy data for ' + ', '.join(
-            f'<a href="https://pepy.tech/projects/{name}">{name}</a>' for name in pending
-        ) + '; not included in the total.' if pending else '')
-        + "\n</p>\n" + END
+        START + "\n"
+        f'**{total:,} cumulative PyPI downloads** across {len(counts)} packages · '
+        '[Pepy](https://pepy.tech/) · '
+        '[Statistics](https://github.com/edujbarrios/edujbarrios/blob/main/PYPI_DOWNLOADS.md)'
+        + (' · Pending: ' + ', '.join(
+            f'[{name}](https://pepy.tech/projects/{name})' for name in pending
+        ) if pending else '')
+        + "\n" + END
     )
     before, remainder = readme.split(START, 1)
     _, after = remainder.split(END, 1)
